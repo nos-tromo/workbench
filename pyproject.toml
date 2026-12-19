@@ -9,11 +9,11 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 license = "Apache-2.0"
 dependencies = [
-    "fastapi>=0.165.1",
+    "fastapi>=0.168.0",
     "prometheus-client>=0.26.0",
     "pydantic>=2.14.4",
     "python-multipart>=0.0.34",
-    "uvicorn>=0.55.0",
+    "uvicorn>=0.56.0",
 ]
 
 [project.optional-dependencies]
@@ -31,7 +31,7 @@ executor = [
     "pandas>=3.1.2",
     "pi-heif>=1.4.0",
     "pillow>=13.0.0",
-    "pypdf>=7.2.0",
+    "pypdf>=7.3.1",
     "pypdfium2>=5.15.2",
     "python-docx>=1.2.0",
     "python-pptx>=1.0.2",
@@ -45,7 +45,7 @@ Repository = "https://github.com/nos-tromo/workbench.git"
 [dependency-groups]
 dev = [
     "httpx>=0.29.0",
-    "httpx2>=2.18.0",
+    "httpx2>=2.18.1",
     "mcp>=2",
     "pillow-heif>=1.9.0",
     "pre-commit>=4.7.0",
