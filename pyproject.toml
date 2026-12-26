@@ -9,11 +9,11 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 license = "Apache-2.0"
 dependencies = [
-    "fastapi>=0.168.0",
-    "prometheus-client>=0.26.0",
+    "fastapi>=0.168.3",
+    "prometheus-client>=0.27.0",
     "pydantic>=2.14.4",
-    "python-multipart>=0.0.34",
-    "uvicorn>=0.56.0",
+    "python-multipart>=0.0.37",
+    "uvicorn>=0.58.0",
 ]
 
 [project.optional-dependencies]
@@ -23,7 +23,7 @@ executor = [
     "cryptography>=51.0.1",
     "docxtpl>=0.20.2",
     "lxml>=6.2.1",
-    "markdown-it-py>=4.3.0",
+    "markdown-it-py>=4.4.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "odfpy>=1.4.1",
@@ -31,12 +31,12 @@ executor = [
     "pandas>=3.1.2",
     "pi-heif>=1.4.0",
     "pillow>=13.0.0",
-    "pypdf>=7.3.1",
+    "pypdf>=7.4.2",
     "pypdfium2>=5.15.2",
     "python-docx>=1.2.0",
     "python-pptx>=1.0.2",
     "scipy>=1.18.1",
-    "xlsxwriter>=3.3.5",
+    "xlsxwriter>=3.3.7",
 ]
 
 [project.urls]
@@ -46,12 +46,12 @@ Repository = "https://github.com/nos-tromo/workbench.git"
 dev = [
     "httpx>=0.29.0",
     "httpx2>=2.18.1",
-    "mcp>=2",
+    "mcp>=2.4.0",
     "pillow-heif>=1.9.0",
     "pre-commit>=4.7.0",
     "pyrefly==1.1.1",
     "pytest>=9.2.0",
-    "pyyaml>=6.0.4",
+    "pyyaml>=6.0.5",
     "reportlab>=5.1.3",
     "ruff==0.15.14",
 ]
